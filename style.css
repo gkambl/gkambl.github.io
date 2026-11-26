@@ -29,21 +29,25 @@ li{margin:5px 0}
 .card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px 18px;break-inside:avoid}
 .card h3{margin:0 0 4px;font-size:16px}
 .card p{margin:0;color:var(--muted);font-size:14.5px}
+.note-case{color:var(--muted);margin:-6px 0 16px;font-size:15px}
+.case{margin:0}
 .tag{display:inline-block;font-size:11px;font-weight:600;color:var(--muted);border:1px solid var(--line);border-radius:99px;padding:0 8px;margin-left:6px;vertical-align:middle}
 .note{font-size:13px;color:var(--muted);margin-top:12px}
 footer{margin-top:40px;padding:28px 0 48px;border-top:1px solid var(--line);font-size:15px}
 @media (max-width:640px){header.hero h1{font-size:32px}.skills,.projects{grid-template-columns:1fr}}
 @media print{
- .note{display:none}
- @page{size:A4;margin:8mm}
- body{font-size:9.3pt;line-height:1.4;background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
- header.hero{padding:12px 0 10px}header.hero h1{font-size:22pt}header.hero p.lead{font-size:10pt;margin-bottom:6px}
+ .note,#community{display:none}
+ @page{size:A4;margin:7mm}
+ body{font-size:8.8pt;line-height:1.33;background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ header.hero{padding:10px 0 8px}header.hero h1{font-size:22pt}header.hero p.lead{font-size:10pt;margin-bottom:6px}
  header.hero .role{font-size:10.5pt;margin-bottom:4px}
  header.hero nav{font-size:9.5pt}
- section{padding-top:8px}h2{margin-bottom:6px;padding-bottom:4px}
- .job{margin-bottom:6px}.job h3{font-size:11pt}li{margin:1px 0}.org{margin:0 0 4px}
- .skills>div{break-inside:avoid}.skills{gap:4px 20px}.skills p{font-size:9pt}
- .projects{gap:5px}.card{padding:5px 8px;break-inside:avoid}.card p{font-size:8.5pt}
- footer{margin-top:6px;padding:6px 0}
+ section{padding-top:6px}h2{margin-bottom:6px;padding-bottom:4px}
+ .job{margin-bottom:4px}.job h3{font-size:11pt}li{margin:1px 0}.org{margin:0 0 4px}
+ .skills>div{break-inside:avoid}.skills{gap:4px 20px}.skills p{font-size:8.6pt}
+ .projects{gap:5px}.card{padding:5px 8px;break-inside:avoid}.card p{font-size:8.2pt}
+ .note-case{margin:-2px 0 3px;font-size:8.6pt}.case{font-size:8.6pt}
+ #case-studies .job{margin-bottom:2px}#case-studies .org{margin:0}.projects{margin-bottom:0}
+ footer{margin-top:2px;padding:4px 0;font-size:9pt}
  a{border:0}
 }
